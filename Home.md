@@ -15,3 +15,5 @@
 # Author
 **Luis Felipe Ariza Vesga** (larizav@sena.edu.co)
 # Descripción
+Mostraremos como se realiza desde ceros la implementacion de una red celular privada 4G utilizando el software srsRAN y la USRP b200-mini-i
+# Descarga del repositorio desde Github
