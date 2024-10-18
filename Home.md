@@ -700,6 +700,9 @@ Setting frequency: DL=2680.0 Mhz, UL=2560.0 MHz for cc_idx=0 nof_prb=25
 
 ```
 # Configuracion del APN en el telefono celular
+Debemos crear un APN con el nombre: sena.srsran.com y APN: sena.srsran.com
+![WhatsApp Image 2024-10-18 at 18 54 50](https://github.com/user-attachments/assets/d165cb48-c2e8-457d-8a30-ed47c59ae17b)
 
+# Visualizacion de conexion celular
 ![WhatsApp Image 2024-10-18 at 18 54 50 (2)](https://github.com/user-attachments/assets/691556df-f073-4c90-898f-b648eda08a1a)
 
