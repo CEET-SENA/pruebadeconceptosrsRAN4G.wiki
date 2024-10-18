@@ -699,3 +699,7 @@ Type <t> to view trace
 Setting frequency: DL=2680.0 Mhz, UL=2560.0 MHz for cc_idx=0 nof_prb=25
 
 ```
+# Configuracion del APN en el telefono celular
+
+![WhatsApp Image 2024-10-18 at 18 54 50 (2)](https://github.com/user-attachments/assets/691556df-f073-4c90-898f-b648eda08a1a)
+
