@@ -601,3 +601,25 @@ rrc_inactivity_timer = 300000
 #s1_setup_max_retries = -1
 #rx_gain_offset = 62
 ```
+# Lanzamiento del epc
+```shell
+sudo srsepc /home/lfarizav/srsRAN_4G/epc.conf 
+
+Built in Release mode using commit ec29b0c1f on branch master.
+
+
+---  Software Radio Systems EPC  ---
+
+Reading configuration file /home/lfarizav/srsRAN_4G/epc.conf...
+HSS Initialized.
+MME S11 Initialized
+MME GTP-C Initialized
+MME Initialized. MCC: 0xf001, MNC: 0xff01
+SPGW GTP-U Initialized.
+SPGW S11 Initialized.
+SP-GW Initialized.
+```
+# Lanzamiento del eNB
+```shell
+sudo srsenb
+```
